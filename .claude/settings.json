@@ -1,0 +1,11 @@
+{
+  "extraKnownMarketplaces": {
+    "iart-ai": {
+      "source": "github",
+      "repo": "iart-ai/web-animation-skills"
+    }
+  },
+  "enabledPlugins": {
+    "web-animation-skills@iart-ai": true
+  }
+}
